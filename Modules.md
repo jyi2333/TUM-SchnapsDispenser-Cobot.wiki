@@ -23,4 +23,5 @@ This program will start from `pour_pos` then grab the bottle x and pour it y tim
 
 ## 5. pour_end_home.urp
 This program will move gripper back home from `pour_pos` in a safe routine.
-
+![position of glasses](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/glasses.jpg)
+![position of bottles, pour_pos, hover_1](images/positions.jpg)
