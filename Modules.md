@@ -6,7 +6,7 @@ This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum S
 * registers: `in1` for `glass_x`, `in2` for `glass_y`
 * start position: home
 * end position: `Turn_to_hover_1`
-This program will go through the array from [0,0] till a glass is detected, the detected glass will be selected and picked up, then it will be moved to a existing position `Turn_to_hover_1` which is defined in repository `cocktail_mixer`, which is for reuse of `mixer_put_glass_and_grab.urp`.
+</par>This program will go through the array from [0,0] till a glass is detected, the detected glass will be selected and picked up, then it will be moved to a existing position `Turn_to_hover_1` which is defined in repository `cocktail_mixer`, which is for reuse of `mixer_put_glass_and_grab.urp`.
 
 ## 2. mixer_put_glass_and_grab.urp
 * parameters: NULL
