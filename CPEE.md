@@ -12,3 +12,6 @@ see [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/P
 
 ### Test Recipe
 Data Element `[[1,2],[3,1]]` means 2 portions from bottle 1 and 1 portion from bottle 3.
+
+![position of glasses](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/glasses.jpg)
+![position of bottles, pour_pos, hover_1](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/positions.jpg)
