@@ -8,10 +8,7 @@ This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum S
 * end position: `Turn_to_hover_1`
 <br />This program is an extension of program `mixer_select_glass.urp`. It will go through the array[glass_x][glass_y] from [0,0] till a glass is detected, the detected glass will be selected and picked up, then it will be moved to a existing position `Turn_to_hover_1` which is defined in repository `cocktail_mixer`, which is for reuse of `mixer_put_glass_and_grab.urp`.
 
-<video width="640" height="360" controls>
-  <source src="https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/videos/detect_select_glass.mp4">
-  Your browser does not support the video tag.
-</video>
+https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/releases/download/v1.0/detect_select_glass.mp4
 
 ## 2. mixer_put_glass_and_grab.urp
 * parameters: NULL
