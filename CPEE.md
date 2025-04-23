@@ -2,10 +2,13 @@ see [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/P
 
 ### variables 
 * means we have 2 rows of glasses, each row 5 glasses.
+* `index` counts loops, which represents for the bottles involved in a recipe.
+* `bottle_x`  tells the robot which bottle it should grab.
+* `loop` tells the robot how manz portions are required from `bottle_x`.
 
 
 
 
 
 ### Test Recipe
-Data Element `[[1,2],[3,1]]` which means 2 portions from bottle 1 and 1 portion from bottle 3.
+Data Element `[[1,2],[3,1]]` means 2 portions from bottle 1 and 1 portion from bottle 3.
