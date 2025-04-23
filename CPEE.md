@@ -8,4 +8,4 @@ see [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/P
 
 
 ### Test Recipe
-Data Element [[1,2],[3,1]] which means 2 portions from bottle 1 and 1 portion from bottle 3.
+Data Element `[[1,2],[3,1]]` which means 2 portions from bottle 1 and 1 portion from bottle 3.
