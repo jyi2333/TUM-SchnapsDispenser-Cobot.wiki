@@ -11,6 +11,9 @@ This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum S
 
 https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
 
+https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%201.jpg
+https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%202.jpg
+
 
 
 ## 2. mixer_put_glass_and_grab.urp
@@ -18,7 +21,7 @@ https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
 * registers: NULL
 * start position: home
 * end position: `Turn_to_hover_1`
-As mentioned above, this is a reuse of existing program to move the glass from `Turn_to_hover_1` to `hover_1`, and then grab it again from another direction in order to move it to the next glass position `pour_pos` in Step 3.
+As mentioned above, this is a reuse of existing program which move the glass from `Turn_to_hover_1` to `hover_1`, and then grab it again from another direction in order to move it to the next glass position `pour_pos` in Step 3.
 
 
 https://github.com/user-attachments/assets/a99ca547-4fdb-457e-a935-9cc8585d57ee
@@ -26,7 +29,7 @@ https://github.com/user-attachments/assets/a99ca547-4fdb-457e-a935-9cc8585d57ee
 
 
 ## 3. place_glass_hover_1_to_pour_pos_rotate_gripper.urp
-This program will move the glass to `pour_pos` and then move and rotate the gripper to `pour_start`. This program is used to connect the two existing programs.
+This program will move the glass to `pour_pos` and then move and rotate the gripper to `pour_start`. This program is used to connect the two existing programs. The rotation is required because `grab_pour_put_back_bottle.urp` was designed before the `mixer_put_glass_and_grab.urp` was found, and also to avoid crashing the camera. 
 
 
 https://github.com/user-attachments/assets/6c8d3cd4-db75-4e30-8a58-25779b1b587c
