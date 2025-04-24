@@ -2,11 +2,11 @@ Welcome to the TUM-SchnapsDispenser-Cobot wiki!
 This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum Subtainable Process Automation.
 
 ## 1. detect_select_glass_to_turn_to_hover_1.urp
-* parameters: `glass_x` and `glass_y` for the location of glasses
+* parameters: `glass_x` for rows and`glass_y` for columns of glasses
 * registers: `in1` for `glass_x`, `in2` for `glass_y`
 * start position: `home`
 * end position: `Turn_to_hover_1`
-<br />This program is an extension of program `mixer_select_glass.urp`. It will go through the array[glass_x][glass_y] from [0,0] till a glass is detected, the detected glass will be selected and picked up, then it will be moved to a existing position `Turn_to_hover_1` which is defined in repository `cocktail_mixer`, which is for reuse of `mixer_put_glass_and_grab.urp`.
+<br />This program is an extension of program `mixer_select_glass.urp`. It will go through the array[glass_x][glass_y] from `[0,0]` till a glass is detected, the detected glass will be selected and picked up, then it will be moved to a existing position `Turn_to_hover_1` which is defined in repository `cocktail_mixer`, which is for reuse of `mixer_put_glass_and_grab.urp`.
 
 
 https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
