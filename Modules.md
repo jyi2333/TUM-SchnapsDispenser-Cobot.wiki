@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
 * registers: NULL
 * start position: home
 * end position: `Turn_to_hover_1`
-As mentioned above, this is a reuse of existing program which move the glass from `Turn_to_hover_1` to `hover_1`, and then grab it again from another direction in order to move it to the next glass position `pour_pos` in Step 3.
+As mentioned above, this is a reuse of existing program in directory `cocktail_mixer` which moves the glass from `Turn_to_hover_1` to `hover_1`, and then grab it again from another direction in order to move it to the next glass position `pour_pos` in Step 3.
 
 
 https://github.com/user-attachments/assets/a99ca547-4fdb-457e-a935-9cc8585d57ee
