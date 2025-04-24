@@ -10,9 +10,8 @@ This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum S
 
 
 https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
-
-https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%201.jpg
-https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%202.jpg
+[detect_select_glass_part_1](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%201.jpg)
+[detect_select_glass_part_2](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%202.jpg)
 
 
 
