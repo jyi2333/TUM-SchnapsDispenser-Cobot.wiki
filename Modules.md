@@ -2,6 +2,9 @@ Welcome to the TUM-SchnapsDispenser-Cobot wiki!
 This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum Subtainable Process Automation.
 
 ## 1. detect_select_glass_to_turn_to_hover_1.urp
+![detect_select_glass_part_1](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%201.jpg)
+![detect_select_glass_part_2](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%202.jpg)
+
 * parameters: `glass_x` for rows and`glass_y` for columns of glasses
 * registers: `in1` for `glass_x`, `in2` for `glass_y`
 * start position: `home`
@@ -10,8 +13,6 @@ This is the documentation of Schnaps Dispenser project from WiSe2024 Praktikum S
 
 
 https://github.com/user-attachments/assets/eb54bb12-6e62-4f4d-895d-f8220ec73f1c
-![detect_select_glass_part_1](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%201.jpg)
-![detect_select_glass_part_2](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/detect_select_glass%20part%202.jpg)
 
 
 
