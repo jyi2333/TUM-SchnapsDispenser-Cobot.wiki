@@ -1,4 +1,5 @@
 see [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/)
+If it did't work, see [schnapsDispenser_v1](https://cpee.org/hub/server/Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/schnapsDispenser_v1.xml/open?stage=development)
 
 ### variables 
 * means we have 2 rows of glasses, each row 5 glasses.
