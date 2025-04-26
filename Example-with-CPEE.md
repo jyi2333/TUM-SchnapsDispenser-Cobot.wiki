@@ -1,6 +1,7 @@
-see [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/)
-If it did't work, see [schnapsDispenser_v1](https://cpee.org/hub/server/Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/schnapsDispenser_v1.xml/open?stage=development)
+see the process in [liquorDispenser](https://cpee.org/hub/?stage=development&dir=Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/)
+If it did't work, see [schnapsDispenser_v1.xml](https://cpee.org/hub/server/Teaching.dir/Prak.dir/TUM-Prak-24-WS.dir/Jingwen%20Yi.dir/liquorDispenser.dir/schnapsDispenser_v1.xml/open?stage=development)
 
+The Test performance: see videos in [Modules](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/wiki/Modules)
 ### variables 
 * `glass_x` and `glass_y` represent the indices of glasses.
 * `index` counts loops, which represents for the numbers of bottles involved in a recipe.
