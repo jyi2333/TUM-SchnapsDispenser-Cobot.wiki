@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/ccb005d5-f105-43d4-bb20-5fb31f62e2ba
 
 ## 5. pour_end_home.urp
 This program will move gripper back home from `pour_pos` in a safe routine.
-![pour_end_home]（https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/pour_end_home.jpg）
+![pour_end_home](https://github.com/jyi2333/TUM-SchnapsDispenser-Cobot/blob/main/images/pour_end_home.jpg)
 
 
 
